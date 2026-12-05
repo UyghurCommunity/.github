@@ -16,6 +16,7 @@
 | [Uyghur Starters](https://github.com/UyghurCommunity/uyghur-starters) | Four standalone RTL website templates and the v0.2.0 CLI for 6 UI components | [Demo](https://uyghurcommunity.github.io/uyghur-starters/) |
 | [Uyghur Keyboard](https://github.com/UyghurCommunity/uyghur-keyboard) | Virtual keyboard and Web Component with selectable layouts, optional typing aids, themes and a one-file embed | [Demo](https://uyghurcommunity.github.io/uyghur-keyboard/) |
 | [Lughet API](https://github.com/UyghurCommunity/lughet-api) | Dictionary search with filters, suggestions, daily word, stats and a local/HTTP SDK, with 500 draft entries | [Demo](https://uyghurcommunity.github.io/lughet-api/) |
+| [Uyghur Spell](https://github.com/UyghurCommunity/uyghur-spell) | Spell-checking and correction with Uyghur morphology, ranked suggestions and a 60,000-word list | [npm](https://www.npmjs.com/package/@uyghurcommunity/spell) |
 | [Uyghur RTL Lab](https://github.com/UyghurCommunity/uyghur-rtl-lab) | Mixed-direction examples, Unicode inspection and frontend recipes | [Demo](https://uyghurcommunity.github.io/uyghur-rtl-lab/) |
 | [Uyghur AI Eval](https://github.com/UyghurCommunity/uyghur-ai-eval) | Offline scoring tools and transparent draft evaluation tasks | [Demo](https://uyghurcommunity.github.io/uyghur-ai-eval/) |
 
@@ -36,7 +37,7 @@ The dictionary entries and evaluation tasks are **original drafts awaiting commu
 - Propose original, clearly licensed cultural artwork or language data.
 - Add small examples and help translate documentation.
 
-Eight package artifacts across seven projects have versioned npm-compatible archives in their GitHub Releases, including the separate React adapter artifact in the UI repository. npm registry publication is deferred; each README describes the current installation path. All project websites use the externally linked ALKATIP Basma font for Uyghur text.
+Ten packages are on npm under [`@uyghurcommunity`](https://www.npmjs.com/org/uyghurcommunity), each published from its GitHub repository with provenance: `text`, `lughet`, `keyboard`, `ui`, `ui-react`, `create`, `ai-eval`, `doppa`, `spell` and `spell-lexicon-wiki`. All project websites use the externally linked ALKATIP Basma font for Uyghur text.
 
 ## Support / قوللاش
 

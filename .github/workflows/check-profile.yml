@@ -1,0 +1,32 @@
+name: Check community documentation
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  documentation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate tracked Markdown and organization profile
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          import re
+          import subprocess
+          profile = pathlib.Path("profile/README.md")
+          assert profile.is_file() and profile.read_text(encoding="utf-8").strip(), "Missing or empty organization profile"
+          files = subprocess.check_output(["git", "ls-files", "-z", "--", "*.md"]).split(b"\0")
+          for raw in filter(None, files):
+              path = pathlib.Path(raw.decode("utf-8"))
+              text = path.read_text(encoding="utf-8")
+              if re.search(r"(?m)^(?:<{7} |>{7} |\|{7} )", text):
+                  raise SystemExit(f"Unresolved merge marker in {path}")
+          print("Organization profile and tracked Markdown validated.")
+          PY
